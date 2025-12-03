@@ -1,1 +1,14 @@
-[]
+[
+    {
+        "text": "Complete project report",
+        "completed": false
+    },
+    {
+        "text": "Prepare presentation",
+        "completed": true
+    },
+    {
+        "text": "Review code changes",
+        "completed": false
+    }
+]

@@ -1,1 +1,9 @@
-{}
+{
+    "work_duration": 25,
+    "short_break": 6,
+    "long_break": 12,
+    "cycles_before_long_break": 4,
+    "auto_start": false,
+    "sound_file": "sounds/notification.mp3",
+    "dark_mode": true
+}
